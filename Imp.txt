@@ -1,0 +1,4 @@
+68bcf09320b0e4dabdd840e217343c24
+
+
+https://api.openweathermap.org/data/2.5/weather?q=London&appid=68bcf09320b0e4dabdd840e217343c24
